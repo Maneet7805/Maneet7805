@@ -31,6 +31,7 @@
   <a href="https://github.com/mmanela/diffplex/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-diffplex.svg" width="49%" alt="DiffPlex: added readable ToString() to DiffPiece. Merged." /></a>
   <a href="https://github.com/nunit/nunit/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-nunit.svg" width="49%" alt="NUnit: made test ID generation thread-safe. Merged." /></a>
   <a href="https://github.com/unitycatalog/unitycatalog/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-unitycatalog.svg" width="49%" alt="Unity Catalog: clearer error for too-small token signing keys. Merged." /></a>
+  <a href="https://github.com/pygame-community/pygame-ce/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-pygame.svg" width="49%" alt="pygame-ce: clarified event and transform docs. Merged." /></a>
 </p>
 
 
