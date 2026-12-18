@@ -29,9 +29,10 @@
 <p align="center">
   <a href="https://github.com/spectreconsole/spectre.console/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-spectre.svg" width="49%" alt="Spectre.Console: cleared rejected spaces in TextPrompt. Merged." /></a>
   <a href="https://github.com/mmanela/diffplex/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-diffplex.svg" width="49%" alt="DiffPlex: added readable ToString() to DiffPiece. Merged." /></a>
-  <a href="https://github.com/nunit/nunit/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-nunit.svg" width="49%" alt="NUnit: made test ID generation thread-safe. Merged." /></a>
+  <a href="https://github.com/nunit/nunit/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-nunit.svg" width="49%" alt="NUnit: thread-safe test IDs and IgnoreCase for char?. Merged." /></a>
   <a href="https://github.com/unitycatalog/unitycatalog/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-unitycatalog.svg" width="49%" alt="Unity Catalog: clearer error for too-small token signing keys. Merged." /></a>
   <a href="https://github.com/pygame-community/pygame-ce/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-pygame.svg" width="49%" alt="pygame-ce: clarified event and transform docs. Merged." /></a>
+  <a href="https://github.com/Listenarrs/Listenarr/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-listenarr.svg" width="49%" alt="Listenarr: disabled bulk delete while the library fails to load. Merged." /></a>
 </p>
 
 
