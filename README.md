@@ -27,15 +27,17 @@
 ### Open Source Contributions
 
 <p align="center">
-  <a href="https://github.com/spectreconsole/spectre.console/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-spectre.svg" width="49%" alt="Spectre.Console: cleared rejected spaces in TextPrompt. Merged." /></a>
-  <a href="https://github.com/mmanela/diffplex/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-diffplex.svg" width="49%" alt="DiffPlex: added readable ToString() to DiffPiece. Merged." /></a>
-  <a href="https://github.com/nunit/nunit/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-nunit.svg" width="49%" alt="NUnit: thread-safe test IDs and IgnoreCase for char?. Merged." /></a>
-  <a href="https://github.com/unitycatalog/unitycatalog/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-unitycatalog.svg" width="49%" alt="Unity Catalog: clearer error for too-small token signing keys. Merged." /></a>
-  <a href="https://github.com/pygame-community/pygame-ce/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-pygame.svg" width="49%" alt="pygame-ce: clarified event and transform docs. Merged." /></a>
-  <a href="https://github.com/Listenarrs/Listenarr/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-listenarr.svg" width="49%" alt="Listenarr: disabled bulk delete while the library fails to load. Merged." /></a>
-  <a href="https://github.com/unoplatform/uno/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-uno.svg" width="49%" alt="Uno Platform: seed script skips mirrored theme XAML. Merged." /></a>
-  <a href="https://github.com/apache/wicket/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-wicket.svg" width="49%" alt="Apache Wicket: fixed the OSGi import in wicket-util. Merged." /></a>
+  <a href="https://github.com/spectreconsole/spectre.console/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/tile-spectre.svg" width="24%" alt="Spectre.Console: merged pull request." /></a>
+  <a href="https://github.com/mmanela/diffplex/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/tile-diffplex.svg" width="24%" alt="DiffPlex: merged pull request." /></a>
+  <a href="https://github.com/nunit/nunit/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/tile-nunit.svg" width="24%" alt="NUnit: merged pull request." /></a>
+  <a href="https://github.com/unitycatalog/unitycatalog/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/tile-unitycatalog.svg" width="24%" alt="Unity Catalog: merged pull request." /></a>
+  <a href="https://github.com/pygame-community/pygame-ce/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/tile-pygame.svg" width="24%" alt="pygame-ce: merged pull request." /></a>
+  <a href="https://github.com/Listenarrs/Listenarr/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/tile-listenarr.svg" width="24%" alt="Listenarr: merged pull request." /></a>
+  <a href="https://github.com/unoplatform/uno/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/tile-uno.svg" width="24%" alt="Uno Platform: merged pull request." /></a>
+  <a href="https://github.com/apache/wicket/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/tile-wicket.svg" width="24%" alt="Apache Wicket: merged pull request." /></a>
 </p>
+
+<p align="center"><sub>11 merged pull requests in 8 projects &middot; <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManeet7805+-user%3AManeet7805&type=pullrequests">see all merged PRs</a></sub></p>
 
 
 ### GitHub Analytics
