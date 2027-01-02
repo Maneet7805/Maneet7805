@@ -33,6 +33,7 @@
   <a href="https://github.com/unitycatalog/unitycatalog/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-unitycatalog.svg" width="49%" alt="Unity Catalog: clearer error for too-small token signing keys. Merged." /></a>
   <a href="https://github.com/pygame-community/pygame-ce/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-pygame.svg" width="49%" alt="pygame-ce: clarified event and transform docs. Merged." /></a>
   <a href="https://github.com/Listenarrs/Listenarr/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-listenarr.svg" width="49%" alt="Listenarr: disabled bulk delete while the library fails to load. Merged." /></a>
+  <a href="https://github.com/unoplatform/uno/pulls?q=is%3Apr+is%3Amerged+author%3AManeet7805"><img src="assets/oss-uno.svg" width="49%" alt="Uno Platform: seed script skips mirrored theme XAML. Merged." /></a>
 </p>
 
 
