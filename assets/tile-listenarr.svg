@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="68" viewBox="0 0 200 68" role="img" aria-label="Listenarr: merged pull request.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}.l{stroke-dasharray:190;animation:d 1s ease-out both}@keyframes d{from{stroke-dashoffset:190}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.l{animation:none}}</style>
+<rect width="200" height="66" rx="10" fill="#f4f2ee"/>
+<path class="l" d="M10 64H190" stroke="#FF7A59" stroke-width="3" stroke-linecap="round"/>
+<rect x="12" y="13" width="40" height="40" rx="10" fill="#0d0d0d"/><text x="32" y="38" text-anchor="middle" font-size="14" fill="#f4f2ee">LA</text>
+<text x="62" y="30" font-size="13" font-weight="600" fill="#0d0d0d">Listenarr</text>
+<circle cx="66" cy="46" r="4" fill="#8250df"/><text x="75" y="50" font-size="10.5" fill="#5c5850">Merged</text>
+</svg>
